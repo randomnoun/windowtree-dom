@@ -16,6 +16,7 @@ import org.w3c.dom.Document;
 
 import com.randomnoun.common.XmlUtil;
 import com.randomnoun.common.log4j2.Log4j2CliConfiguration;
+import com.randomnoun.common.windowtreedom.WindowTreeDom;
 
 /** Unit test for WindowTreeDom 
  *
