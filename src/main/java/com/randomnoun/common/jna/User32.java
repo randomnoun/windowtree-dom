@@ -45,7 +45,7 @@ public interface User32 extends com.sun.jna.platform.win32.User32 {
     /**
     * Send a message to the win32 control identified by hwnd.
     *
-    * @param hwnd
+    * @param hWnd
     * The handle to the win32 control.
     * @param msg
     * The given message.
@@ -60,7 +60,7 @@ public interface User32 extends com.sun.jna.platform.win32.User32 {
     /**
     * Send a message to the win32 control identified by hwnd.
     *
-    * @param hwnd
+    * @param hWnd
     * The handle to the win32 control.
     * @param wMsg
     * The given message.
@@ -75,7 +75,7 @@ public interface User32 extends com.sun.jna.platform.win32.User32 {
     /**
     * Send a message to the win32 control identified by hwnd.
     *
-    * @param hwnd
+    * @param hWnd
     * The handle to the win32 control.
     * @param wMsg
     * The given message.
@@ -92,7 +92,7 @@ public interface User32 extends com.sun.jna.platform.win32.User32 {
     /**
     * Define the window position.
     *
-    * @param hwnd
+    * @param hWnd
     * The handle to the window.
     * @param hWndInsertAfter
     * A control handle reference position.
@@ -114,7 +114,7 @@ public interface User32 extends com.sun.jna.platform.win32.User32 {
     /**
     * Destroy the given window.
     *
-    * @param hwnd
+    * @param hWnd
     * The window indentifier.
     * @return True if destroy succeed, false otherwise.
     */

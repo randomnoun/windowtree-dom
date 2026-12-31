@@ -72,6 +72,12 @@
             <artifactId>xalan</artifactId>
             <version>2.7.3</version>
         </dependency>
+        <!-- xalan 2.7.3's published pom has no dependencies, so its serializer has to be listed explicitly -->
+        <dependency>
+            <groupId>xalan</groupId>
+            <artifactId>serializer</artifactId>
+            <version>2.7.3</version>
+        </dependency>
 
         <dependency>
             <groupId>net.java.dev.jna</groupId>

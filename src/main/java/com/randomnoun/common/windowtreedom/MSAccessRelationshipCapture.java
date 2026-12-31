@@ -65,7 +65,7 @@ import com.sun.jna.platform.win32.WinGDI;
  * that probably requires access to information that isn't contained in the
  * windows window tree.
  * 
- * @TODO handle maximimised relationship MDI window
+ * TODO handle maximimised relationship MDI window
  *
  * @author knoxg
  */

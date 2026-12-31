@@ -58,7 +58,7 @@ public interface Kernel32 extends com.sun.jna.platform.win32.Kernel32 {
 	/**
 	 * Original signature : <code>int WriteProcessMemory(HANDLE, LPVOID, LPVOID, DWORD, LPDWORD)</code><br>
 	 * <i>native declaration : line 56</i><br>
-	 * @deprecated use the safer methods {@link #WriteProcessMemory(com.sun.jna.Pointer, com.sun.jna.Pointer, com.sun.jna.Pointer, int, java.nio.IntBuffer)} and {@link #WriteProcessMemory(com.sun.jna.Pointer, com.sun.jna.Pointer, com.sun.jna.Pointer, int, com.sun.jna.ptr.IntByReference)} instead
+	 * @deprecated use the safer methods {@link #WriteProcessMemory(HANDLE, Pointer, Pointer, int, IntBuffer)} and {@link #WriteProcessMemory(HANDLE, Pointer, Pointer, int, IntByReference)} instead
 	 */
 	@Deprecated 
 	boolean WriteProcessMemory(HANDLE handle, Pointer lpBaseAddress, Pointer lpBuffer, int nSize, IntByReference lpNumberOfBytesWritten);
@@ -70,7 +70,7 @@ public interface Kernel32 extends com.sun.jna.platform.win32.Kernel32 {
 	/**
 	 * Original signature : <code>int ReadProcessMemory(HANDLE, LPCVOID, LPVOID, DWORD, LPDWORD)</code><br>
 	 * <i>native declaration : line 68</i><br>
-	 * @deprecated use the safer methods {@link #ReadProcessMemory(com.sun.jna.Pointer, com.sun.jna.Pointer, com.sun.jna.Pointer, int, java.nio.IntBuffer)} and {@link #ReadProcessMemory(com.sun.jna.Pointer, com.sun.jna.Pointer, com.sun.jna.Pointer, int, com.sun.jna.ptr.IntByReference)} instead
+	 * @deprecated use the safer methods {@link #ReadProcessMemory(HANDLE, Pointer, Pointer, int, IntBuffer)} and {@link #ReadProcessMemory(HANDLE, Pointer, Pointer, int, IntByReference)} instead
 	 */
 	// char[] was Pointer; who knows, this might work
 	@Deprecated 
