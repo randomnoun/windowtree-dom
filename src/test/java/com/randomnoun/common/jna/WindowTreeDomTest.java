@@ -15,7 +15,7 @@ import org.apache.log4j.Logger;
 import org.w3c.dom.Document;
 
 import com.randomnoun.common.XmlUtil;
-import com.randomnoun.common.log4j2.Log4j2CliConfiguration;
+import com.randomnoun.common.log4j.Log4jCliConfiguration;
 import com.randomnoun.common.windowtreedom.WindowTreeDom;
 
 /** Unit test for WindowTreeDom 
@@ -38,7 +38,7 @@ public class WindowTreeDomTest extends TestCase {
 	}
 	
 	public static void main(String args[]) throws ParserConfigurationException, IOException, TransformerException {
-		Log4j2CliConfiguration lcc = new Log4j2CliConfiguration();
+		Log4jCliConfiguration lcc = new Log4jCliConfiguration();
 		lcc.init("", null);
 		WindowTreeDomTest wtdt = new WindowTreeDomTest();
 		wtdt.testWindowTreeDom();

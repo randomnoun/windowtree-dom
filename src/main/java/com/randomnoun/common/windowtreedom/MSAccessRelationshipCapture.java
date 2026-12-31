@@ -7,7 +7,6 @@ package com.randomnoun.common.windowtreedom;
 import java.awt.AWTException; 
 import java.awt.Image;
 import java.awt.image.BufferedImage;
-import java.awt.image.RenderedImage;
 import java.io.File;
 import java.io.FileInputStream;
 import java.io.IOException;
@@ -28,7 +27,6 @@ import org.w3c.dom.Element;
 import org.w3c.dom.NodeList;
 
 import com.randomnoun.common.XmlUtil;
-import com.randomnoun.common.log4j2.Log4j2CliConfiguration;
 import com.sun.jna.Memory;
 import com.randomnoun.common.jna.GDI32;
 //import com.sun.jna.platform.win32.GDI32;
@@ -37,6 +35,7 @@ import com.randomnoun.common.jna.GDI32;
 import com.sun.jna.platform.win32.Kernel32;
 // import com.sun.jna.platform.win32.User32;
 import com.randomnoun.common.jna.User32;
+import com.randomnoun.common.log4j.Log4jCliConfiguration;
 import com.sun.jna.platform.win32.WinDef.DWORD;
 import com.sun.jna.platform.win32.WinDef.HBITMAP;
 import com.sun.jna.platform.win32.WinDef.HDC;
@@ -302,7 +301,7 @@ public class MSAccessRelationshipCapture {
 				log4jProps = null;
 			}
 			
-			Log4j2CliConfiguration lcc = new Log4j2CliConfiguration();
+			Log4jCliConfiguration lcc = new Log4jCliConfiguration();
 			lcc.init("[MSARAutomator] ", log4jProps);
 			int argIndex = 0;
 	

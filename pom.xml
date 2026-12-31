@@ -26,92 +26,52 @@
             <version>1.0.1</version>
             <scope>compile</scope>
         </dependency>
-        
-        <!--
+
         <dependency>
             <groupId>com.randomnoun.common</groupId>
             <artifactId>common-public</artifactId>
-            <version>1.0.10</version>
+            <version>1.0.43</version>
             <exclusions>
-                <exclusion>
-                    <groupId>org.springframework</groupId>
-                    <artifactId>spring-context</artifactId>
-                </exclusion>
-                <exclusion>
-                    <groupId>org.springframework</groupId>
-                    <artifactId>spring-expression</artifactId>
-                </exclusion>
-                <exclusion>
-                    <groupId>org.springframework</groupId>
-                    <artifactId>spring-aop</artifactId>
-                </exclusion>
-                <exclusion>
-                    <groupId>org.springframework</groupId>
-                    <artifactId>spring-context-support</artifactId>
-                </exclusion>
-                <exclusion>
-                    <groupId>org.springframework</groupId>
-                    <artifactId>spring-orm</artifactId>
-                </exclusion>
-                <exclusion>
-                    <groupId>org.springframework</groupId>
-                    <artifactId>spring-oxm</artifactId>
-                </exclusion>
-                <exclusion>
-                    <groupId>org.springframework</groupId>
-                    <artifactId>spring-webmvc-portlet</artifactId>
-                </exclusion>
-                <exclusion>
-                    <groupId>org.springframework</groupId>
-                    <artifactId>spring-web</artifactId>
-                </exclusion>
-                <exclusion>
-                    <groupId>org.springframework</groupId>
-                    <artifactId>spring-webmvc</artifactId>
-                </exclusion>
-                <exclusion>
-                    <groupId>javax.mail</groupId>
-                    <artifactId>mail</artifactId>
-                </exclusion>
-                <exclusion>
-                    <groupId>commons-beanutils</groupId>
-                    <artifactId>commons-beanutils</artifactId>
-                </exclusion>
-                <exclusion>
-                    <groupId>commons-httpclient</groupId>
-                    <artifactId>commons-httpclient</artifactId>
-                </exclusion>
-                <exclusion>
-                    <groupId>org.ccil.cowan.tagsoup</groupId>
-                    <artifactId>tagsoup</artifactId>
-                </exclusion>
-                <exclusion>
-                    <groupId>com.randomnoun.common</groupId>
-                    <artifactId>jessop</artifactId>
-                </exclusion>
-                <exclusion>
-                	<groupId>org.springframework</groupId>
-                	<artifactId>spring-core</artifactId>
-                </exclusion>
-                <exclusion>
-                	<groupId>org.springframework</groupId>
-                	<artifactId>spring-tx</artifactId>
-                </exclusion>
-                <exclusion>
-                	<groupId>org.springframework</groupId>
-                	<artifactId>spring-jdbc</artifactId>
-                </exclusion>
-                <exclusion>
-                	<groupId>org.apache.httpcomponents</groupId>
-                	<artifactId>httpclient</artifactId>
-                </exclusion>
-                <exclusion>
-                	<groupId>jakarta.mail</groupId>
-                	<artifactId>jakarta.mail-api</artifactId>
-                </exclusion>
+            	<exclusion>
+            		<groupId>org.springframework</groupId>
+            		<artifactId>spring-tx</artifactId>
+            	</exclusion>
+            	<exclusion>
+            		<groupId>jakarta.mail</groupId>
+            		<artifactId>jakarta.mail-api</artifactId>
+            	</exclusion>
+            	<exclusion>
+            		<groupId>org.springframework</groupId>
+            		<artifactId>spring-core</artifactId>
+            	</exclusion>
+            	<exclusion>
+            		<groupId>org.apache.httpcomponents</groupId>
+            		<artifactId>httpclient</artifactId>
+            	</exclusion>
+            	<exclusion>
+            		<groupId>org.springframework</groupId>
+            		<artifactId>spring-context-support</artifactId>
+            	</exclusion>
+            	<exclusion>
+            		<groupId>org.springframework</groupId>
+            		<artifactId>spring-jdbc</artifactId>
+            	</exclusion>
+            	<exclusion>
+            		<groupId>commons-beanutils</groupId>
+            		<artifactId>commons-beanutils</artifactId>
+            	</exclusion>
+            	<exclusion>
+            		<groupId>org.ccil.cowan.tagsoup</groupId>
+            		<artifactId>tagsoup</artifactId>
+            	</exclusion>
             </exclusions>
         </dependency>
-        -->
+    
+        <dependency>    
+            <groupId>xalan</groupId>
+            <artifactId>xalan</artifactId>
+            <version>2.7.3</version>
+        </dependency>
 
         <dependency>
             <groupId>net.java.dev.jna</groupId>
